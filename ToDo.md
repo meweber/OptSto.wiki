@@ -2,13 +2,15 @@
 > ( ) = is not yet done   
    
 **Must-have**   
+(x) calculate Pareto-rang for each individual in generation G   
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
-(x) calculate Pareto-rang for each individual in generation G   
 ( ) implement muck-out-function for archive (delete dominated individuals)
 
 **Tests**   
-( ) check correctness of totalDistance- and totalStandings-calculation   
+( ) check correctness of totalDistance-calculation   
+( ) check correctness of totalStandings-calculation   
+( ) check correctness of dominates-function   
 
 **Visualization**   
 (x) visualize archive
