@@ -1,5 +1,5 @@
 **Goals**
-> explain alternatives
+> explain alternatives   
 > as bullet points
 NSGA2 --> alle Fronten berechnen (- lange Dauer)
 
