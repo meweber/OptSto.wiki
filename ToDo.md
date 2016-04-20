@@ -5,19 +5,19 @@
 (x) calculate Pareto-rang for each individual in generation G   
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
-( ) implement muck-out-function for archive (delete dominated individuals)
-
+( ) implement muck-out-function for archive (delete dominated individuals)   
+   
 **Tests**   
 ( ) check correctness of totalDistance-calculation   
 ( ) check correctness of totalStandings-calculation   
 ( ) check correctness of dominates-function   
-
+   
 **Visualization**   
-(x) visualize archive
+(x) visualize archive   
 ( ) visualize Pareto-front   
 ( ) improve visualization   
-( ) x-axis start at '0'
-
+( ) x-axis start at '0'   
+   
 **Optional**   
 ( ) more intelligent crossing/evolution-function (e.g. VEGA, NPGA, SPEA, PAES, NSGA2)   
 ( ) 12 instead of 18 teams => create 2 groups of 2 with each 2 sub-groups of 3 etc.   
