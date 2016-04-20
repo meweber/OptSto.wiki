@@ -1,9 +1,10 @@
 
-# "Composition des poules pour un championnat"
 ## To Dos
-
+> (x) = is done   
+> ( ) = is not yet done   
+   
 **Must-have**   
-   ( ) implement "mutation"   
+( ) implement "mutation"   
 ( ) implement "fitness-function"   
 (x) calculate Pareto-rang for each individual in generation G
 
