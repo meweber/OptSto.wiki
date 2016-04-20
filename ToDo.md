@@ -3,6 +3,7 @@
    
 **Must-have**   
 (x) calculate Pareto-rang for each individual in generation G   
+( ) implement "Kung 1975 - Algorithm 4.1"
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
 ( ) implement muck-out-function for archive (delete dominated individuals)   
