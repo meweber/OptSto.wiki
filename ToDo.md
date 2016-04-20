@@ -1,5 +1,4 @@
 
-## To Dos
 > (x) = is done   
 > ( ) = is not yet done   
    
