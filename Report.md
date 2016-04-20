@@ -27,14 +27,17 @@ For knowing the best results for our two-dimensional problem, we need to estimat
 
 + **GoalX**   
 <GoalDescription>   
+   
+   
+## Implementation
+**Global structure**   
 
+**Initialization of the population**   
 
-## What we did
-    **Global structure**
-    **Initialization of the population**
-### Crossing
-### Mutation
+**Algorithm for "evolution"**   
 
-**wie die arbeiten die ziele erfüllen**
++ **Reproduction**   
 
-**Ergebnis beschreiben**
++ **Mutation**
+
+## How we achieved the goals
