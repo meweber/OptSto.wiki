@@ -1,6 +1,6 @@
 **Goals**
 > explain alternatives   
-> as bullet points
+> as bullet points   
 NSGA2 --> alle Fronten berechnen (- lange Dauer)
 
 Algo4.1 --> schnell, nur 1.Front
