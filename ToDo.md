@@ -6,6 +6,7 @@
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
 ( ) implement muck-out-function for archive (delete dominated individuals)   
+( ) write the report, 5-10 pages (how do we initialize the population? / which algorithms do we use / the result / pictures of the result / etc.)   
    
 **Tests**   
 ( ) check correctness of totalDistance-calculation   
