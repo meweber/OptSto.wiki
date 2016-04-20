@@ -1,18 +1,18 @@
-
 > (x) = is done   
 > ( ) = is not yet done   
    
 **Must-have**   
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
-(x) calculate Pareto-rang for each individual in generation G
+(x) calculate Pareto-rang for each individual in generation G   
+( ) implement muck-out-function for archive (delete dominated individuals)
 
 **Tests**   
 ( ) check correctness of totalDistance- and totalStandings-calculation   
 
-
 **Visualization**   
-(x) visualize Pareto front   
+(x) visualize archive
+( ) visualize Pareto-front   
 ( ) improve visualization   
 ( ) x-axis start at '0'
 
