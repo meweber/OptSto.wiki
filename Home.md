@@ -1,10 +1,10 @@
 
-# Project "Composition des poules pour un championnat"
+# "Composition des poules pour un championnat"
 ## To Dos
-### Must-have
+**Must-have**
 ( ) implement "mutation"
 ( ) implement "fitness-function"
 ( ) 
-### Tests
-### Visualization
-### Optional
+**Tests**
+**Visualization**
+**Optional**
