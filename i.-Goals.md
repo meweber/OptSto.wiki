@@ -7,7 +7,7 @@ For knowing the best results for our two-dimensional problem, we need to estimat
     (+) calculates all fronts   
  (o) iterative calculation   
  (-) compares every individual of the generation with all the other individuals of the generation   
- (-) collects no further used information (pn and Sp)   
+ (-) collects information that is no further used (pn and Sp)   
  (-) O(N²)   
  (-) very slow   
 
@@ -15,7 +15,7 @@ For knowing the best results for our two-dimensional problem, we need to estimat
     (+) calculates only first Pareto front   
  (o) iterative calculation   
  (-) compares every individual of the generation with all the other individuals of the generation   
- (-) collects no further used information (pn and Sp)   
+ (-) collects information that is no further used (pn and Sp)   
  (-) ???O(N²)???   
    
  + _Option "Kung 1975 - Algorithm 4.1"_   
