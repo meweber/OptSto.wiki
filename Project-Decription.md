@@ -3,9 +3,9 @@
  
 L’idée est d’utiliser un algorithme génétique pour répartir les équipes dans différents groupes d’un championnat. 
  
-**Objectif**: La répartition idéale doit être un compromis entre d’une part la distance totale parcourue par les équipes au cours du championnat et l’équité2 sportive (équilibre des deux poules).
+__Objectif__: La répartition idéale doit être un compromis entre d’une part la distance totale parcourue par les équipes au cours du championnat et l’équité2 sportive (équilibre des deux poules).
  
-**Règle**: Les règles d’évolution (mutation, croisement), sont laissées à l’appréciation3 de l’étudiant. 
+__Règle__: Les règles d’évolution (mutation, croisement), sont laissées à l’appréciation3 de l’étudiant. 
  
 **Evaluation**: On fournit une matrice de distance entre les différentes équipes participant au championnat ainsi que pour chaque équipe, un niveau sportif. Le critère de distance est la distance totale parcourue par les équipes dans le championnat. Le critère d’équité sportive se fait en sommant la force des équipes au sein de chacun des groupes. Des critères plus fins pourront être expérimentés. 
  
