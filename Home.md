@@ -5,6 +5,7 @@ Welcome to the OptSto wiki!
 
 .
 + **Project report**
- 1. [Goals](https://github.com/meweber/OptSto/wiki/i.-Goals)
- 1. [Implementation](https://github.com/meweber/OptSto/wiki/ii.-Implementation)   
- 1. [Goal achievement](https://github.com/meweber/OptSto/wiki/iii.-Goal-achievement) 
+ 1. [Introduction](https://github.com/meweber/OptSto/wiki/i.-Introduction)
+ 1. [Goals](https://github.com/meweber/OptSto/wiki/ii.-Goals)
+ 1. [Implementation](https://github.com/meweber/OptSto/wiki/iii.-Implementation)   
+ 1. [Goal achievement](https://github.com/meweber/OptSto/wiki/iv.-Goal-achievement) 
