@@ -1,7 +1,7 @@
 Welcome to the OptSto wiki!   
 
 + **[ToDo list](https://github.com/meweber/OptSto/wiki/z.-ToDo-list)**   
-+ **[Project description](https://github.com/meweber/OptSto/wiki/z.-Project-Decription)**
++ **[Project description [fr.]](https://github.com/meweber/OptSto/wiki/z.-Project-Decription)**
 
 .
 + **Project report**
