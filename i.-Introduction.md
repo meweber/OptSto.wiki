@@ -1,4 +1,4 @@
-<introduction>
+<project summary>
 ...
 
 <content of the report>
