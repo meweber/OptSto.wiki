@@ -1,4 +1,4 @@
-This chapter describes and explains the implementation. First we are going to have a look at the global structure of the code,, followed by an in-detail-description of the algorithm for the initialization of the population as well as for the population evolution.
+This chapter describes and explains the implementation. First we are going to have a look at the global structure of the code, followed by an in-detail-description of the algorithm for the initialization of the population as well as for the population evolution.
 
 ## Global structure
 The implementation is structured using the Model-view-controller pattern. In the following we explain in global which tasks every of these fulfill:
