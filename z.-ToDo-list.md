@@ -3,10 +3,9 @@
    
 **Must-have**   
 (x) calculate Pareto-rang for each individual in generation G   
-( ) implement "[Kung 1975](http://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf) - Algorithm 4.1"   
+(x) implement "[Kung 1975](http://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf) - Algorithm 4.1"   
 ( ) implement "mutation"   
 ( ) implement "fitness-function"   
-( ) implement muck-out-function for archive (delete dominated individuals)   
 ( ) write the report, 5-10 pages (how do we initialize the population? / which algorithms do we use / the result / pictures of the result / etc.)   
    
 **Tests**   
@@ -15,8 +14,7 @@
 ( ) check correctness of dominates-function   
    
 **Visualization**   
-(x) visualize archive   
-( ) visualize Pareto-front   
+(x) visualize Pareto-front   
 ( ) improve visualization   
 ( ) x-axis start at '0'   
    
