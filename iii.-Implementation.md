@@ -27,4 +27,4 @@ In detail, the mutation-algorithm works as followed: We calculate for each indiv
 In a nutshell, we create copies of the last Pareto individuals that have a "defect" compared to the original at two positions in the DNA (i.e. it's coding has swapped from "False" to "True" or from "True" to "False").
    
 + **Produce individuals by crossing**   
-...<explain crossing algorithm for the generation of children>
+Last but not least, we create the rest of the individuals (...<information that there is a wished/defined amount of individuals per generation>) by crossing. We have three different crossing algorithms: First we cross all the members of the last Pareto front with each other. Second we cross the members of the last Pareto front with at least one random individual not being member of the last Pareto front. Third we cross randomly individuals with each other.
