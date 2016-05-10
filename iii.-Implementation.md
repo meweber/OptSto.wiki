@@ -24,7 +24,7 @@ For the next generation we retake all the individuals of the previous Pareto fro
 + **Produce individuals by mutation**   
 In addition we create individuals by mutating the individuals of our last Pareto front.   
 In detail, the mutation-algorithm works as followed: We calculate for each individual of the last Pareto front two random positions where its DNA is going to "mutate". Those two positions have to be of opposite value (therefore one position's value is "false" one is "true"). The next step is to create an individual with the same DNA with the exception of these two positions. If the position's value of the original had been "True", the copy's value at that position is "False" etc.   
-In a nutshell, we create copies of the last Pareto individuals that have a "defect" (i.e. it's coding has swapped from "False" to "True" or from "True" to "False") compared to the original at two positions in the DNA.
+In a nutshell, we create copies of the last Pareto individuals that have a "defect" compared to the original at two positions in the DNA (i.e. it's coding has swapped from "False" to "True" or from "True" to "False").
    
 + **Produce individuals by crossing**   
 ...<explain crossing algorithm for the generation of children>
