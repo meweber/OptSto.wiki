@@ -19,7 +19,7 @@ The implementation is structured using the Model-view-controller pattern. In the
 Every next generation is based on its previous generation. We use a set of three techniques to obtain the individuals of the new (respectively next) generation:
 + **Retake best individuals**   
 For the next generation we retake all the individuals of the previous Pareto front, respectively the best results of our previous generation.   
-[(+) Therefore we don't need an archive to store our best result (e.g. <name algorithms that do so>).]
+We have decided to do so (<im Gegensatz zu bspw. NSGA-II>), as we  [(+) Therefore we don't need an archive to store our best result (e.g. <name algorithms that do so>).]
    
 + **Produce individuals by mutation**   
 In addition we create individuals by mutating the individuals of our last Pareto front.   
