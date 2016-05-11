@@ -1,10 +1,14 @@
 This chapter describes and explains the implementation. <First we are going to have a look at the global structure of the code, followed by an in-detail-description of the algorithm for the initialization of the population as well as for the population evolution.>
 
 ## Modeling the problem
-In the code, the distribution of the given teams into two groups is represented as a one-dimensional matrix of Boolean values. Following the genetic approach, we call it "DNA". As each team has to have the same number of members, each DNA has the same number of True- and False-values. For the matrix representation we use the python numpy-library. We chose to represent the DNA as a numpy-matrix to later use the tactics of the numpy-library to calculate the total distances etc. 
++ **DNA**   
+In the code, the distribution of the given teams into two groups is represented as a one-dimensional matrix (i.e. a vector) of Boolean values. Following the genetic approach, we call it "DNA" <TODO: code citation>. As each team has to have the same number of members, each DNA has the same number of True- and False-values. For the matrix representation, we use the python numpy-library. We chose to represent the DNA as a numpy-matrix to later use the tactics of the numpy-library to calculate the total distances etc.
++ **Data input**   
+As for the DNA, the distances as well as the team names and standing information are represented as numpy-matrixs. They are global program values.
++ **Evaluation of the total distance**   
 
-<## Global structure
-The implementation is structured using the Model-view-controller pattern. In the following we explain in global which tasks every of these fulfill.
++ **Evaluation of the standing difference**   
+
 
 ## Genetic algorithm
 
@@ -20,6 +24,11 @@ The implementation is structured using the Model-view-controller pattern. In the
 
 ## Solution / Results
 
+
+
+
+< ## Global structure
+The implementation is structured using the Model-view-controller pattern. In the following we explain in global which tasks every of these fulfill.
 
 **Model**   
 ...
