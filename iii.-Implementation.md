@@ -28,3 +28,6 @@ In a nutshell, we create copies of the last Pareto individuals that have a "defe
    
 + **Produce individuals by crossing**   
 Last but not least, we create the rest of the individuals (...<information that there is a wished/defined amount of individuals per generation>) by crossing. We have three different crossing algorithms: First we cross all the members of the last Pareto front with each other. Second we cross the members of the last Pareto front with at least one random individual not being member of the last Pareto front. Third we cross randomly individuals with each other.
+
+## Result
+...
