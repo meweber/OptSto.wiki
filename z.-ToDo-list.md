@@ -5,13 +5,13 @@
 (x) calculate Pareto-rang for each individual in generation G   
 (x) implement "[Kung 1975](http://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf) - Algorithm 4.1"   
 (x) implement "mutation"   
-( ) implement "fitness-function"   
+(x) implement "fitness-function" ("Pareto"-domination)   
 ( ) write the report, 5-10 pages (how do we initialize the population? / which algorithms do we use / the result / pictures of the result / etc.)   
    
 **Tests**   
+(x) check correctness of Pareto calculation   
 ( ) check correctness of totalDistance-calculation   
 ( ) check correctness of totalStandings-calculation   
-(x) check correctness of Pareto calculation   
    
 **Visualization**   
 (x) visualize Pareto-front  
