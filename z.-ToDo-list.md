@@ -2,7 +2,7 @@
 > ( ) = is not yet done   
    
 **Must-have**   
-(x) calculate Pareto-rang for each individual in generation G   
+(x) calculate Pareto rang (only first and second Pareto front and "rest") for each individual in generation G   
 (x) implement "[Kung 1975](http://www.eecs.harvard.edu/~htk/publication/1975-jacm-kung-luccio-preparata.pdf) - Algorithm 4.1"   
 (x) implement "mutation"   
 (x) implement "fitness-function" ("Pareto"-domination)   
