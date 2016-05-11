@@ -11,7 +11,7 @@
 **Tests**   
 ( ) check correctness of totalDistance-calculation   
 ( ) check correctness of totalStandings-calculation   
-( ) check correctness of dominates-function   
+(x) check correctness of Pareto calculation   
    
 **Visualization**   
 (x) visualize Pareto-front  
