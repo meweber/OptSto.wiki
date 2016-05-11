@@ -1,18 +1,16 @@
-This chapter describes and explains the implementation. <First we are going to have a look at the global structure of the code, followed by an in-detail-description of the algorithm for the initialization of the population as well as for the population evolution.>
+This chapter describes and explains the implementation. <First we are going to have a look at the global structure of the code, followed by an in-detail-description of ...
 
 ## Global structure
 The implementation is structured using the Model-view-controller pattern:
-+ **Model:**
++ **Model:**   
    + Definition of the data structure: individual, generation and evolution.
    + Definition of functions for the evaluation of the total distance and the total standing difference for individuals as well as generations.
    + A sorting function for the individuals of a generation.
    + Patterns for comparing two individuals.
-+ **View:** 
-Implementation of the majority of the text-based user interface as well as the visualization in form of diagrams:
-   + Show the individuals of one generation in a diagram, distinguishing by color the individuals of the first Pareto front (in red), those of the second (in blue) and the rest (in green).
-
-+ **Controller** 
-
++ **View:**   
+Implementation of the majority of the text-based user interface as well as various visualization in form of diagrams.
++ **Controller:**   
+Implementation of the input for the configuration parameters, algorithms for creating evolutions, generations and individuals as well as to algorithms for the calculation of the Pareto front. 
 
 ## Modeling the problem
 + **DNA**   
