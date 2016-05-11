@@ -1,5 +1,19 @@
 This chapter describes and explains the implementation. <First we are going to have a look at the global structure of the code, followed by an in-detail-description of the algorithm for the initialization of the population as well as for the population evolution.>
 
+## Global structure
+The implementation is structured using the Model-view-controller pattern:
++ **Model:**
+   + Definition of the data structure: individual, generation and evolution.
+   + Definition of functions for the evaluation of the total distance and the total standing difference for individuals as well as generations.
+   + A sorting function for the individuals of a generation.
+   + Patterns for comparing two individuals.
++ **View:** 
+Implementation of the majority of the text-based user interface as well as the visualization in form of diagrams:
+   + Show the individuals of one generation in a diagram, distinguishing by color the individuals of the first Pareto front (in red), those of the second (in blue) and the rest (in green).
+
++ **Controller** 
+
+
 ## Modeling the problem
 + **DNA**   
 In the code, the distribution of the given teams into two groups is represented as a one-dimensional matrix (i.e. a vector) of Boolean values. Following the genetic approach, we call it "DNA" <TODO: code citation>. As each team has to have the same number of members, each DNA has the same number of True- and False-values. For the matrix representation, we use the python numpy-library. We chose to represent the DNA as a numpy-matrix to later use the tactics of the numpy-library to calculate the total distances etc.
@@ -17,36 +31,6 @@ _totalDistance = (DNA * Dm * DNA.T) + ((-DNA) * Dm * (-DNA).T)_
 ## Genetic algorithm
 
 ### Evolution
-
-### Generations
-
-### Selection
-
-## Visualization and text-based user interface
-
-## Heuristic experience
-
-## Solution / Results
-
-
-
-
-< ## Global structure
-The implementation is structured using the Model-view-controller pattern. In the following we explain in global which tasks every of these fulfill.
-
-**Model**   
-...
-
-**View**   
-...
-
-**Controller**   
-...>
-
-## Initialization of the population
-...
-
-## Evolution algorithm ("genetic algorithm")
 Every next generation is based on its previous generation. We use a set of three techniques to obtain the individuals of the new (respectively next) generation:
 + **Retake best individuals**   
 For the next generation we retake all the individuals of the previous Pareto front, respectively the best results of our previous generation.   
@@ -59,6 +43,24 @@ In a nutshell, we create copies of the last Pareto individuals that have a "defe
    
 + **Produce individuals by crossing**   
 Last but not least, we create the rest of the individuals (...<information that there is a wished/defined amount of individuals per generation>) by crossing. We have three different crossing algorithms: First we cross all the members of the last Pareto front with each other. Second we cross the members of the last Pareto front with at least one random individual not being member of the last Pareto front. Third we cross randomly individuals with each other.
+
+### Selection
+
+## Visualization and text-based user interface
+
+## Heuristic experience
+
+## Solution / Results
+
+
+
+
+
+
+## Initialization of the population
+...
+
+## Evolution algorithm ("genetic algorithm")
 
 ## Result
 ...
