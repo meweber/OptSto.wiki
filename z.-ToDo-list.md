@@ -10,8 +10,8 @@
    
 **Tests**   
 (x) check correctness of Pareto calculation   
-( ) check correctness of totalDistance-calculation   
-( ) check correctness of totalStandings-calculation   
+( ) check correctness of total distance calculation   
+( ) check correctness of total standing difference calculation   
    
 **Visualization**   
 (x) visualize Pareto-front  
