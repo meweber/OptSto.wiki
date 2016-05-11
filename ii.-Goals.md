@@ -1,4 +1,7 @@
-+ **GoalX**   
++ **Use of a genetic algorithm for the distribution of the teams**   
+<GoalDescription>   
+
++ **Use of evolution rules (e.g. mutation or crossing)
 <GoalDescription>   
 
 + **Calculate Pareto-front**   
